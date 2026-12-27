@@ -2,10 +2,12 @@
 
 A web dashboard showing how malaria cases have changed since 2000.
 
-Live site: [add your link after Step 4]
+Live site: coming soon
 
 ## Why I built it
-[2 sentences in your own words]
+I helped with the medicine stock system at a pharmacy in Nairobi, and it got me
+interested in how software can support health work. I chose malaria because it is
+still a serious problem in East Africa, and I wanted to make the data easy to see.
 
 ## What it does
 - Compares three countries on one chart
@@ -14,8 +16,12 @@ Live site: [add your link after Step 4]
 - Lets you download the filtered data
 
 ## What the data shows
-In Kenya, estimated cases fell from about 220 per 1,000 people at risk in 2000
-to about 74 in 2024. [Add what you notice about Uganda and Tanzania]
+- Kenya: estimated cases fell from about 220 per 1,000 people at risk in 2000
+  to about 74 in 2024, a drop of 66%.
+- Uganda: cases fell by about 45%, but it still has the highest rate of the
+  three, at about 264 in 2024.
+- Tanzania: cases fell by about 59% overall, but they have gone up again since
+  2018, from about 111 to 137.
 
 ## Data and limits
 WHO Global Health Observatory, via the World Bank (SH.MLR.INCD.P3).
