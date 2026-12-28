@@ -2,7 +2,7 @@
 
 A web dashboard showing how malaria cases have changed since 2000.
 
-Live site: coming soon
+Live site: https://malaria-dashboard-cmt4zkw3ansq9ztel6sdvl.streamlit.app/
 
 ## Why I built it
 I helped with the medicine stock system at a pharmacy in Nairobi, and it got me
