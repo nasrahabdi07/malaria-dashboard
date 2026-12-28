@@ -28,9 +28,11 @@ WHO Global Health Observatory, via the World Bank (SH.MLR.INCD.P3).
 The figures are national estimates, so they do not show differences between counties.
 
 ## How to run it
+```
 pip install -r requirements.txt
 python get_data.py
 streamlit run app.py
+```
 
 ## Built with
 Python, pandas, Plotly, Streamlit
